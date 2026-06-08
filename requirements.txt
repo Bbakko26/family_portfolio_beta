@@ -1,0 +1,8 @@
+streamlit>=1.32.0
+pandas>=2.1.0
+plotly>=5.18.0
+gspread>=6.0.0
+google-auth>=2.27.0
+finance-datareader
+yfinance>=0.2.36
+numpy>=1.26.0
